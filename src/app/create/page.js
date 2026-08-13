@@ -187,30 +187,30 @@ function CreateWishContent() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-950 text-slate-100 py-8 px-4 sm:px-6 lg:px-8">
+    <div className="min-h-screen bg-white text-slate-900 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto space-y-6">
         
         {/* Wizard Title Bar */}
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-800 pb-4">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-200 pb-4">
           <div>
             <div className="flex items-center gap-2">
               <span className="w-8 h-8 rounded-xl bg-gradient-to-tr from-rose-500 to-amber-400 flex items-center justify-center text-white font-bold text-xs shadow-md">
                 <Sparkles className="w-4 h-4" />
               </span>
-              <h1 className="text-2xl font-black text-white tracking-tight">Wish Creation Wizard</h1>
+              <h1 className="text-2xl font-black text-slate-900 tracking-tight">Wish Creation Wizard</h1>
             </div>
-            <p className="text-xs text-slate-400 mt-1">
+            <p className="text-xs text-slate-500 mt-1">
               Customize your digital surprise step-by-step with real-time live preview.
             </p>
           </div>
 
           {/* Mobile View Toggle */}
-          <div className="flex sm:hidden bg-slate-900 p-1 rounded-xl border border-slate-800 self-start">
+          <div className="flex sm:hidden bg-white p-1 rounded-xl border border-slate-200 self-start">
             <button
               type="button"
               onClick={() => setMobileTab('form')}
               className={`px-4 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
-                mobileTab === 'form' ? 'bg-rose-500 text-white shadow-md' : 'text-slate-400'
+                mobileTab === 'form' ? 'bg-rose-500 text-white shadow-md' : 'text-slate-500'
               }`}
             >
               <Edit3 className="w-3.5 h-3.5" /> Edit Form
@@ -219,7 +219,7 @@ function CreateWishContent() {
               type="button"
               onClick={() => setMobileTab('preview')}
               className={`px-4 py-1.5 rounded-lg text-xs font-bold transition-all flex items-center gap-1.5 ${
-                mobileTab === 'preview' ? 'bg-rose-500 text-white shadow-md' : 'text-slate-400'
+                mobileTab === 'preview' ? 'bg-rose-500 text-white shadow-md' : 'text-slate-500'
               }`}
             >
               <Eye className="w-3.5 h-3.5" /> Live Preview
@@ -260,12 +260,12 @@ function CreateWishContent() {
                     isActive
                       ? 'bg-rose-500 text-white shadow-md shadow-rose-500/20'
                       : isDone
-                      ? 'bg-slate-800 text-slate-300 hover:bg-slate-700'
-                      : 'bg-slate-900/60 text-slate-500 border border-slate-800'
+                      ? 'bg-slate-100 text-slate-600 hover:bg-slate-200 border border-slate-200'
+                      : 'bg-white text-slate-400 border border-slate-200'
                   }`}
                 >
                   <span className={`w-5 h-5 rounded-full flex items-center justify-center text-[10px] ${
-                    isActive ? 'bg-white text-rose-600' : isDone ? 'bg-rose-500/30 text-rose-300' : 'bg-slate-800 text-slate-400'
+                    isActive ? 'bg-white text-rose-600' : isDone ? 'bg-rose-100 text-rose-500' : 'bg-slate-100 text-slate-400'
                   }`}>
                     {isDone ? <CheckCircle2 className="w-3.5 h-3.5 text-rose-400" /> : step.id}
                   </span>
@@ -287,7 +287,7 @@ function CreateWishContent() {
           
           {/* Creation Form Panel */}
           <div className={`lg:col-span-6 space-y-6 ${mobileTab === 'preview' ? 'hidden lg:block' : 'block'}`}>
-            <div className="p-6 bg-slate-900/80 border border-slate-800 rounded-3xl shadow-xl min-h-[500px]">
+            <div className="p-6 bg-white border border-slate-200 rounded-3xl shadow-sm min-h-[500px]">
               
               {currentStep === 1 && (
                 <OccasionSelector
@@ -366,7 +366,7 @@ function CreateWishContent() {
                 type="button"
                 onClick={handlePrevious}
                 disabled={currentStep === 1}
-                className="px-5 py-2.5 rounded-xl bg-slate-800 hover:bg-slate-700 disabled:opacity-40 text-slate-300 font-bold text-xs border border-slate-700 transition-all flex items-center gap-1.5"
+                className="px-5 py-2.5 rounded-xl bg-white hover:bg-slate-100 disabled:opacity-40 text-slate-600 font-bold text-xs border border-slate-200 transition-all flex items-center gap-1.5"
               >
                 <ArrowLeft className="w-4 h-4" /> Previous
               </button>

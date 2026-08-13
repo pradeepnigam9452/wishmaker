@@ -1,5 +1,6 @@
 'use client';
 
+import CustomTemplate from './templates/CustomTemplate';
 import LoveScrapbookTemplate from './templates/LoveScrapbookTemplate';
 import RomanticTemplate from './templates/RomanticTemplate';
 import BirthdayTemplate from './templates/BirthdayTemplate';
@@ -30,6 +31,8 @@ export default function WishPreview({ formData }) {
 
   const renderTemplate = () => {
     switch (wish.template) {
+      case 'Custom':
+        return <CustomTemplate wish={wish} />;
       case 'LoveScrapbook':
         return <LoveScrapbookTemplate wish={wish} />;
       case 'Birthday':

@@ -1,8 +1,16 @@
 'use client';
 
-import { Heart, Cake, Gem, Users, GraduationCap, Sparkles, Check } from 'lucide-react';
+import { Wand2, Heart, Cake, Gem, Users, GraduationCap, Sparkles, Check } from 'lucide-react';
 
 export const TEMPLATES = [
+  {
+    id: 'Custom',
+    name: '3D Studio Custom 🔥',
+    icon: Wand2,
+    color: 'from-amber-400 via-rose-500 to-indigo-500',
+    description: 'Dynamic 3D glassmorphic stage, custom ambient light halos, tailored colors & custom typography.',
+    features: ['3D Glassmorphic Stage', 'Dynamic Light Halos', 'Full Studio Styling']
+  },
   {
     id: 'LoveScrapbook',
     name: 'Love Scrapbook 💖',

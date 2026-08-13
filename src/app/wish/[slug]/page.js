@@ -5,6 +5,7 @@ import SurpriseReveal from '@/components/SurpriseReveal';
 import FloatingMusicPlayer from '@/components/FloatingMusicPlayer';
 import ShareModal from '@/components/ShareModal';
 
+import CustomTemplate from '@/components/templates/CustomTemplate';
 import LoveScrapbookTemplate from '@/components/templates/LoveScrapbookTemplate';
 import RomanticTemplate from '@/components/templates/RomanticTemplate';
 import BirthdayTemplate from '@/components/templates/BirthdayTemplate';
@@ -161,6 +162,8 @@ export default function GeneratedWishPage({ params }) {
   // Render Template Component
   const renderTemplate = () => {
     switch (wish.template) {
+      case 'Custom':
+        return <CustomTemplate wish={wish} />;
       case 'LoveScrapbook':
         return <LoveScrapbookTemplate wish={wish} />;
       case 'Birthday':
