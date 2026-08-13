@@ -4,6 +4,14 @@ import { Heart, Cake, Gem, Users, GraduationCap, Sparkles, Check } from 'lucide-
 
 export const TEMPLATES = [
   {
+    id: 'LoveScrapbook',
+    name: 'Love Scrapbook 💖',
+    icon: Heart,
+    color: 'from-amber-400 via-rose-500 to-pink-500',
+    description: 'Aesthetic vintage parchment collage, paper quotes, taped polaroid, kiss marks & sunflowers.',
+    features: ['Scrapbook Collage', 'Paper Tape Polaroid', 'Cute Love Badges']
+  },
+  {
     id: 'Romantic',
     name: 'Romantic ❤️',
     icon: Heart,

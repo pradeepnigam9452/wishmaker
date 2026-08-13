@@ -34,7 +34,7 @@ export const OCCASIONS = [
     color: 'from-rose-600 to-red-500',
     border: 'border-rose-500/30',
     bg: 'bg-rose-500/10',
-    defaultTemplate: 'Romantic',
+    defaultTemplate: 'LoveScrapbook',
     defaultTitle: 'You Are My Everything ❤️',
     defaultMessage: 'In a world full of billions of people, my heart will always choose you.',
     animationStyle: 'Floating Hearts & Soft Particles'

@@ -11,7 +11,7 @@ export default function Navbar() {
     { href: '/', label: 'Home', icon: Heart },
     { href: '/create', label: 'Create Wish', icon: Sparkles },
     { href: '/examples', label: 'Examples', icon: Gift },
-    { href: '/admin', label: 'Admin', icon: LayoutDashboard },
+    // { href: '/admin', label: 'Admin', icon: LayoutDashboard },
   ];
 
   // Don't show navbar on standalone recipient wish pages for full immersion

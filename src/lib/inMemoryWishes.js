@@ -73,3 +73,12 @@ export function deleteInMemoryWish(slug) {
   }
   return global.inMemoryWishesStore.delete(slug);
 }
+
+export function deleteAllInMemoryWishes() {
+  if (!global.inMemoryWishesStore) {
+    global.inMemoryWishesStore = new Map();
+  } else {
+    global.inMemoryWishesStore.clear();
+  }
+}
+
