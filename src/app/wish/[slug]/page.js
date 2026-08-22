@@ -50,11 +50,44 @@ export default function GeneratedWishPage({ params }) {
             setIsSurpriseRevealed(true);
           }
         } else {
-          setError('Wish not found or may have been deleted.');
+          // Check local storage backup
+          let foundInLocal = null;
+          try {
+            const recent = JSON.parse(localStorage.getItem('wishmaker_recent_wishes') || '[]');
+            foundInLocal = recent.find((w) => w.slug === slug);
+          } catch (e) {}
+
+          if (foundInLocal) {
+            setWish(foundInLocal);
+            if (!foundInLocal.passwordProtected) setIsPasswordUnlocked(true);
+            if (!foundInLocal.surpriseReveal?.enabled) setIsSurpriseRevealed(true);
+            
+            // Re-sync to server in background
+            fetch('/api/wishes', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify(foundInLocal),
+            }).catch(() => {});
+          } else {
+            setError('Wish not found or may have been deleted.');
+          }
         }
       } catch (err) {
         console.error('Error loading wish:', err);
-        setError('Failed to load this wish. Please check your connection.');
+        // Check local storage backup on network error
+        let foundInLocal = null;
+        try {
+          const recent = JSON.parse(localStorage.getItem('wishmaker_recent_wishes') || '[]');
+          foundInLocal = recent.find((w) => w.slug === slug);
+        } catch (e) {}
+
+        if (foundInLocal) {
+          setWish(foundInLocal);
+          if (!foundInLocal.passwordProtected) setIsPasswordUnlocked(true);
+          if (!foundInLocal.surpriseReveal?.enabled) setIsSurpriseRevealed(true);
+        } else {
+          setError('Failed to load this wish. Please check your connection.');
+        }
       } finally {
         setLoading(false);
       }

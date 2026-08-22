@@ -23,7 +23,7 @@
 // export default function LandingPage() {
 //   return (
 //     <div className="min-h-screen bg-white text-slate-900 overflow-hidden relative">
-      
+
 //       {/* Background Decorative Glow Gradients */}
 //       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[1000px] h-[500px]  pointer-events-none rounded-full opacity-60" />
 //       <div className="absolute top-96 right-0 w-[400px] h-[400px] bg-rose-100 blur-[80px] pointer-events-none rounded-full opacity-40" />
@@ -57,7 +57,7 @@
 //             <Link
 //               href="/create"
 //               className="w-full sm:w-auto px-8 py-4 rounded-full bg-white hover:bg-slate-50 border border-slate-200 text-slate-700 hover:text-slate-900 font-bold text-base transition-all flex items-center justify-center gap-2 shadow-sm"
-            
+
 //             >
 //               <Sparkles className="w-5 h-5 text-amber-300 group-hover:rotate-12 transition-transform" />
 //               <span>✨ Create Your Wish</span>
@@ -91,7 +91,7 @@
 //                   P
 //                 </div>
 //                 <div>
-//                   <h4 className="text-sm font-bold text-slate-900">a ➔ Priya</h4>
+//                   <h4 className="text-sm font-bold text-slate-900">Rahul ➔ Sneha</h4>
 //                   <span className="text-[11px] text-slate-500">Happy Anniversary ❤️</span>
 //                 </div>
 //               </div>
@@ -415,12 +415,12 @@ export default function LandingPage() {
               <div className="flex items-center gap-3">
 
                 <div className="w-11 h-11 rounded-full bg-gradient-to-br from-rose-100 to-amber-100 flex items-center justify-center text-rose-600 font-bold border border-rose-100">
-                  P
+                  S
                 </div>
 
                 <div>
                   <h4 className="text-sm font-bold text-slate-900">
-                    Pradeep → Priya
+                    Rahul → Sneha
                   </h4>
 
                   <span className="text-[11px] text-slate-500">

@@ -97,14 +97,14 @@ export default function ImageUploader({ images = [], onChange }) {
     <div className="space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h3 className="text-xl font-bold text-white flex items-center gap-2">
+          <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
             <span>Upload Photos</span>
-            <span className="text-xs font-normal bg-slate-800 text-slate-300 px-2.5 py-0.5 rounded-full">
+            <span className="text-xs font-semibold bg-slate-100 text-slate-600 px-2.5 py-0.5 rounded-full border border-slate-200">
               {images.length}/{MAX_IMAGES}
             </span>
           </h3>
-          <p className="text-sm text-slate-400">
-            Add beautiful memories to display in polaroid cards, slideshows, or story cards.
+          <p className="text-xs text-slate-500 mt-0.5">
+            Add beautiful memories for photo galleries, polaroids, or slideshows.
           </p>
         </div>
       </div>
@@ -115,10 +115,10 @@ export default function ImageUploader({ images = [], onChange }) {
         onDragLeave={handleDrag}
         onDragOver={handleDrag}
         onDrop={handleDrop}
-        className={`relative border-2 border-dashed rounded-2xl p-8 text-center transition-all cursor-pointer ${
+        className={`relative border-2 border-dashed rounded-2xl p-7 text-center transition-all cursor-pointer ${
           dragActive
-            ? 'border-rose-500 bg-rose-500/10'
-            : 'border-slate-700 bg-slate-900/60 hover:border-slate-600 hover:bg-slate-800/40'
+            ? 'border-rose-500 bg-rose-50/50'
+            : 'border-slate-300 bg-slate-50 hover:border-slate-400 hover:bg-slate-100/60'
         }`}
       >
         <input
@@ -130,40 +130,40 @@ export default function ImageUploader({ images = [], onChange }) {
           disabled={isUploading || images.length >= MAX_IMAGES}
         />
 
-        <div className="flex flex-col items-center justify-center space-y-3">
-          <div className="w-12 h-12 rounded-full bg-rose-500/10 text-rose-400 flex items-center justify-center">
+        <div className="flex flex-col items-center justify-center space-y-2.5">
+          <div className="w-11 h-11 rounded-full bg-rose-100 text-rose-500 flex items-center justify-center shadow-xs">
             {isUploading ? (
-              <Loader2 className="w-6 h-6 animate-spin" />
+              <Loader2 className="w-5 h-5 animate-spin" />
             ) : (
-              <Upload className="w-6 h-6" />
+              <Upload className="w-5 h-5" />
             )}
           </div>
           <div>
-            <p className="text-sm font-semibold text-white">
+            <p className="text-sm font-semibold text-slate-800">
               {isUploading ? 'Uploading to cloud...' : 'Drag & drop photos here or click to browse'}
             </p>
-            <p className="text-xs text-slate-400 mt-1">
-              Supports JPG, PNG, WEBP (Max 10MB per photo)
+            <p className="text-xs text-slate-400 mt-0.5">
+              JPG, PNG, WEBP (Max 10MB per photo)
             </p>
           </div>
         </div>
       </div>
 
       {error && (
-        <div className="p-3 bg-red-500/10 border border-red-500/20 rounded-xl text-red-400 text-xs">
+        <div className="p-3 bg-red-50 border border-red-200 rounded-xl text-red-600 text-xs">
           {error}
         </div>
       )}
 
       {/* Image Gallery Grid */}
       {images.length > 0 && (
-        <div className="space-y-2">
-          <h4 className="text-xs font-semibold text-slate-300 uppercase tracking-wider">
+        <div className="space-y-2 pt-1">
+          <h4 className="text-xs font-semibold text-slate-700">
             Uploaded Photos ({images.length})
           </h4>
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-3">
             {images.map((url, idx) => (
-              <div key={idx} className="relative group rounded-xl overflow-hidden aspect-square border border-slate-800 bg-slate-900">
+              <div key={idx} className="relative group rounded-xl overflow-hidden aspect-square border border-slate-200 bg-slate-100 shadow-2xs">
                 <img
                   src={url}
                   alt={`Memory ${idx + 1}`}
@@ -171,12 +171,12 @@ export default function ImageUploader({ images = [], onChange }) {
                 />
                 
                 {/* Overlay actions */}
-                <div className="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-2">
+                <div className="absolute inset-0 bg-slate-900/50 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-1.5">
                   {idx > 0 && (
                     <button
                       type="button"
                       onClick={() => handleMove(idx, -1)}
-                      className="p-1.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-white"
+                      className="p-1.5 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-xs"
                       title="Move Left"
                     >
                       <ArrowLeft className="w-3.5 h-3.5" />
@@ -186,7 +186,7 @@ export default function ImageUploader({ images = [], onChange }) {
                   <button
                     type="button"
                     onClick={() => handleDelete(idx)}
-                    className="p-1.5 rounded-full bg-rose-600/80 hover:bg-rose-600 text-white"
+                    className="p-1.5 rounded-full bg-rose-600 hover:bg-rose-700 text-white shadow-xs"
                     title="Delete Image"
                   >
                     <X className="w-3.5 h-3.5" />
@@ -196,7 +196,7 @@ export default function ImageUploader({ images = [], onChange }) {
                     <button
                       type="button"
                       onClick={() => handleMove(idx, 1)}
-                      className="p-1.5 rounded-full bg-slate-800/80 hover:bg-slate-700 text-white"
+                      className="p-1.5 rounded-full bg-white/90 hover:bg-white text-slate-800 shadow-xs"
                       title="Move Right"
                     >
                       <ArrowRight className="w-3.5 h-3.5" />
@@ -204,7 +204,7 @@ export default function ImageUploader({ images = [], onChange }) {
                   )}
                 </div>
 
-                <div className="absolute bottom-1.5 left-1.5 bg-slate-900/80 backdrop-blur-md px-1.5 py-0.5 rounded text-[10px] text-white font-medium">
+                <div className="absolute bottom-1.5 left-1.5 bg-slate-900/70 text-white px-1.5 py-0.5 rounded text-[10px] font-semibold">
                   #{idx + 1}
                 </div>
               </div>

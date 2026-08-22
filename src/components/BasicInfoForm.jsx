@@ -15,22 +15,21 @@ export default function BasicInfoForm({ formData, onChange }) {
   ];
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-5">
       <div>
-        <h3 className="text-xl font-bold text-white flex items-center gap-2">
-          <span>Basic Information</span>
-          <span className="text-xs font-normal bg-slate-800 text-slate-300 px-2.5 py-0.5 rounded-full">Step 2</span>
+        <h3 className="text-base font-bold text-slate-900 flex items-center gap-2">
+          <span>Personal Message & Names</span>
         </h3>
-        <p className="text-sm text-slate-400">
-          Enter who this special wish is for and write your heartfelt personal message.
+        <p className="text-xs text-slate-500 mt-0.5">
+          Enter who this special wish is for and write your heartfelt message.
         </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
         {/* Your Name */}
         <div className="space-y-1.5">
-          <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider">
-            Your Name <span className="text-rose-400">*</span>
+          <label className="block text-xs font-semibold text-slate-700">
+            Your Name <span className="text-rose-500">*</span>
           </label>
           <div className="relative">
             <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-400">
@@ -40,9 +39,9 @@ export default function BasicInfoForm({ formData, onChange }) {
               type="text"
               value={formData.senderName || ''}
               onChange={(e) => handleInputChange('senderName', e.target.value)}
-              placeholder="e.g. Pradeep"
+              placeholder="e.g. Rahul"
               maxLength={40}
-              className="w-full pl-9 pr-4 py-2.5 bg-slate-900/80 border border-slate-700/80 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 text-sm transition-all"
+              className="w-full pl-9 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-500 text-sm transition-all shadow-xs"
             />
           </div>
           <p className="text-[11px] text-slate-400">This will appear in "From [Your Name]"</p>
@@ -50,20 +49,20 @@ export default function BasicInfoForm({ formData, onChange }) {
 
         {/* Recipient Name */}
         <div className="space-y-1.5">
-          <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider">
-            Recipient Name <span className="text-rose-400">*</span>
+          <label className="block text-xs font-semibold text-slate-700">
+            Recipient Name <span className="text-rose-500">*</span>
           </label>
           <div className="relative">
-            <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-rose-400">
-              <Heart className="w-4 h-4 fill-rose-400/20" />
+            <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-rose-500">
+              <Heart className="w-4 h-4 fill-rose-500/20" />
             </div>
             <input
               type="text"
               value={formData.recipientName || ''}
               onChange={(e) => handleInputChange('recipientName', e.target.value)}
-              placeholder="e.g. Priya"
+              placeholder="e.g. Sneha"
               maxLength={40}
-              className="w-full pl-9 pr-4 py-2.5 bg-slate-900/80 border border-slate-700/80 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 text-sm transition-all"
+              className="w-full pl-9 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-500 text-sm transition-all shadow-xs"
             />
           </div>
           <p className="text-[11px] text-slate-400">The person receiving this digital surprise</p>
@@ -73,15 +72,15 @@ export default function BasicInfoForm({ formData, onChange }) {
       {/* Wish Title */}
       <div className="space-y-1.5">
         <div className="flex items-center justify-between">
-          <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider">
-            Wish Title <span className="text-rose-400">*</span>
+          <label className="block text-xs font-semibold text-slate-700">
+            Wish Title <span className="text-rose-500">*</span>
           </label>
           <span className="text-[11px] text-slate-400">
             {(formData.title || '').length}/60
           </span>
         </div>
         <div className="relative">
-          <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-amber-400">
+          <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-amber-500">
             <Sparkles className="w-4 h-4" />
           </div>
           <input
@@ -90,7 +89,7 @@ export default function BasicInfoForm({ formData, onChange }) {
             onChange={(e) => handleInputChange('title', e.target.value)}
             placeholder="e.g. Happy Anniversary ❤️ or Happy 25th Birthday!"
             maxLength={60}
-            className="w-full pl-9 pr-4 py-2.5 bg-slate-900/80 border border-slate-700/80 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 text-sm transition-all"
+            className="w-full pl-9 pr-4 py-2.5 bg-white border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-500 text-sm transition-all shadow-xs"
           />
         </div>
       </div>
@@ -98,8 +97,8 @@ export default function BasicInfoForm({ formData, onChange }) {
       {/* Personal Message */}
       <div className="space-y-1.5">
         <div className="flex items-center justify-between">
-          <label className="block text-xs font-semibold text-slate-300 uppercase tracking-wider">
-            Personal Message <span className="text-rose-400">*</span>
+          <label className="block text-xs font-semibold text-slate-700">
+            Personal Message <span className="text-rose-500">*</span>
           </label>
           <span className="text-[11px] text-slate-400">
             {(formData.message || '').length}/800
@@ -110,28 +109,28 @@ export default function BasicInfoForm({ formData, onChange }) {
             rows={4}
             value={formData.message || ''}
             onChange={(e) => handleInputChange('message', e.target.value)}
-            placeholder="Write your heart out... (e.g. Every moment with you is a memory I want to keep forever...)"
+            placeholder="Write your personal message here..."
             maxLength={800}
-            className="w-full p-3.5 bg-slate-900/80 border border-slate-700/80 rounded-xl text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-rose-500/50 focus:border-rose-500 text-sm leading-relaxed transition-all resize-none"
+            className="w-full p-3 bg-white border border-slate-300 rounded-xl text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-rose-500/20 focus:border-rose-500 text-sm leading-relaxed transition-all resize-none shadow-xs"
           />
         </div>
       </div>
 
       {/* Quick Prompts */}
-      <div className="p-3 bg-slate-900/40 rounded-xl border border-slate-800 space-y-2">
-        <div className="flex items-center gap-1.5 text-xs text-amber-300 font-medium">
-          <MessageSquare className="w-3.5 h-3.5" />
-          <span>Need inspiration? Tap a sample message:</span>
+      <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 space-y-2">
+        <div className="flex items-center gap-1.5 text-xs text-slate-700 font-semibold">
+          <MessageSquare className="w-3.5 h-3.5 text-amber-500" />
+          <span>Need inspiration? Click any message to use:</span>
         </div>
-        <div className="flex flex-wrap gap-2">
+        <div className="flex flex-wrap gap-1.5">
           {sampleMessages.map((msg, index) => (
             <button
               key={index}
               type="button"
               onClick={() => handleInputChange('message', msg)}
-              className="text-xs text-left text-slate-300 hover:text-white bg-slate-800/80 hover:bg-slate-700/80 px-2.5 py-1.5 rounded-lg border border-slate-700/50 transition-colors"
+              className="text-xs text-left text-slate-700 hover:text-slate-900 bg-white hover:bg-slate-100 px-3 py-1.5 rounded-lg border border-slate-200 transition-colors shadow-2xs"
             >
-              {`${msg.slice(0, 45)}...`}
+              {`${msg.slice(0, 48)}...`}
             </button>
           ))}
         </div>

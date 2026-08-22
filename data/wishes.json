@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "alex-birthday-demo",
+    "occasion": "Birthday",
+    "senderName": "Sarah & The Crew",
+    "recipientName": "Alex",
+    "title": "Happy 25th Birthday Alex! 🎂🎉",
+    "message": "Wishing the brightest, funniest, and most incredible friend an unforgettable birthday! May this year bring endless adventure and success.",
+    "images": [
+      "https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80",
+      "https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?auto=format&fit=crop&w=800&q=80"
+    ],
+    "music": {
+      "url": "https://cdn.pixabay.com/download/audio/2022/03/15/audio_c8c8a816ea.mp3?filename=celebration-upbeat-happy-10984.mp3",
+      "filename": "Celebration Upbeat.mp3",
+      "startTime": "00:00",
+      "autoPlayTrigger": "Immediately"
+    },
+    "theme": "Birthday",
+    "template": "Birthday",
+    "customColors": {
+      "primary": "#ec4899",
+      "secondary": "#8b5cf6",
+      "bgStyle": "gradient-party",
+      "font": "sans",
+      "buttonStyle": "rounded-xl"
+    },
+    "story": [
+      {
+        "id": "s1",
+        "title": "Partner in Crime 🥳",
+        "description": "From late night gaming sessions to spontaneous road trips.",
+        "image": "https://images.unsplash.com/photo-1511632765486-a01980e01a18?auto=format&fit=crop&w=800&q=80"
+      }
+    ],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2020",
+        "title": "College Orientation",
+        "description": "The day we first became roomies.",
+        "image": ""
+      },
+      {
+        "id": "t2",
+        "date": "Today",
+        "title": "Quarter Century!",
+        "description": "Welcome to 25, buddy!",
+        "image": ""
+      }
+    ],
+    "secretMessage": {
+      "enabled": true,
+      "title": "🎁 Birthday Surprise Alert!",
+      "content": "Check your doorstep at 7:00 PM tonight — your favorite chocolate cake is on its way!"
+    },
+    "surpriseReveal": {
+      "enabled": true,
+      "boxText": "A birthday surprise is waiting inside! 🎈",
+      "buttonText": "Pop The Balloons & Open 🎂",
+      "countdown": true
+    },
+    "passwordProtected": false,
+    "countdown": {
+      "enabled": false
+    },
+    "isPublic": true,
+    "views": 18
+  },
+  {
+    "slug": "maya-graduation-demo",
+    "occasion": "Graduation",
+    "senderName": "Proud Parents",
+    "recipientName": "Maya",
+    "title": "Congratulations Graduate! 🎓✨",
+    "message": "We are so immensely proud of your dedication, resilience, and brilliance. Watching you walk across that stage is one of our proudest moments.",
+    "images": [
+      "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80"
+    ],
+    "music": {
+      "url": "",
+      "filename": "",
+      "startTime": "00:00",
+      "autoPlayTrigger": "Immediately"
+    },
+    "theme": "Graduation",
+    "template": "Graduation",
+    "customColors": {
+      "primary": "#1e3a8a",
+      "secondary": "#eab308",
+      "bgStyle": "gradient-academic",
+      "font": "serif",
+      "buttonStyle": "rounded-md"
+    },
+    "story": [],
+    "timeline": [
+      {
+        "id": "t1",
+        "date": "2022",
+        "title": "First Semester",
+        "description": "Late night study marathons and relentless focus.",
+        "image": ""
+      },
+      {
+        "id": "t2",
+        "date": "2026",
+        "title": "Class of 2026",
+        "description": "Graduated with Magna Cum Laude honors!",
+        "image": ""
+      }
+    ],
+    "secretMessage": {
+      "enabled": false
+    },
+    "surpriseReveal": {
+      "enabled": true,
+      "boxText": "An honor presentation dedicated to Maya 🎓",
+      "buttonText": "Reveal Achievement 🌟",
+      "countdown": false
+    },
+    "passwordProtected": false,
+    "countdown": {
+      "enabled": false
+    },
+    "isPublic": true,
+    "views": 9
+  },
+  {
+    "slug": "dsds-happy-birthday--f7dzyj",
+    "occasion": "Birthday",
+    "senderName": "sdssdsd",
+    "recipientName": "dsds",
+    "title": "Happy Birthday! 🎂🎉",
+    "message": "Wishing you a day filled with laughter, joy, and all the sweet moments you deserve!",
+    "images": [
+      "data:image/jpeg;base64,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"
+    ],
+    "music": {
+      "url": "https://cdn.pixabay.com/download/audio/2022/05/27/audio_1808fbf07a.mp3?filename=romantic-acoustic-guitar-113271.mp3",
+      "filename": "Romantic Acoustic",
+      "startTime": "00:00",
+      "autoPlayTrigger": "Immediately"
+    },
+    "theme": "Birthday",
+    "template": "Birthday",
+    "customColors": {
+      "primary": "#e11d48",
+      "secondary": "#f43f5e",
+      "bgStyle": "gradient-rose",
+      "font": "sans",
+      "buttonStyle": "rounded-full"
+    },
+    "story": [],
+    "timeline": [],
+    "secretMessage": {
+      "enabled": false,
+      "title": "💌 One More Thing...",
+      "content": ""
+    },
+    "surpriseReveal": {
+      "enabled": true,
+      "boxText": "Someone created a special surprise for you...",
+      "buttonText": "Open Your Surprise ❤️",
+      "countdown": true
+    },
+    "passwordProtected": true,
+    "passwordHash": "$2b$10$lthMqvOtvp8HRlElVTi1gOIQqlL4fY2RM/XlSQHrxzXFxzH5X5XKO",
+    "countdown": {
+      "enabled": false,
+      "title": "Countdown to the Special Day",
+      "targetDate": ""
+    },
+    "isPublic": true,
+    "views": 4,
+    "createdAt": "2026-08-22T13:45:21.728Z",
+    "updatedAt": "2026-08-22T13:45:21.728Z"
+  }
+]

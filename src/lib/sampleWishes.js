@@ -2,10 +2,10 @@
 
 export const sampleWishes = [
   {
-    slug: 'priya-anniversary-demo',
+    slug: 'anniversary-celebration-demo',
     occasion: 'Anniversary',
-    senderName: 'Pradeep',
-    recipientName: 'Priya',
+    senderName: 'Rahul',
+    recipientName: 'Sneha',
     title: 'Happy Anniversary ❤️',
     message: 'Every single moment with you feels like a beautiful dream I never want to wake up from. Thank you for making these past years the happiest of my life.',
     images: [
